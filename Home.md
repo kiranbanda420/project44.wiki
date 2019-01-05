@@ -1,9 +1,9 @@
 Helm
-Logo![sample url](https://github.com/kiranbanda420/project44)
-Build Status Maven Central codecov
+![Logo](https://github.com/kiranbanda420/project44)
+# Build Status Maven Central codecov
 
-A native Scala client for interacting with Consul. There is currently one supported client, which uses http4s to make HTTP calls to Consul. Alternative implementations could be added with relative ease by providing an additional free interpreter for the ConsulOp algebra.
-
+##native Scala client for interacting with Consul. There is currently one supported client, which uses http4s to make HTTP calls to Consul. Alternative implementations could be added with relative ease by providing an additional free interpreter for the ConsulOp algebra.
+###
 Getting Started
 Add the following to your build.sbt:
 
